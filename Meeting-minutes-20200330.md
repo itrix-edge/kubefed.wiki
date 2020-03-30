@@ -5,7 +5,7 @@ weekly work report
     - we use k8s new version 1.17 on Xavier
     - kubefed only use helm2, not support helm3
     - helm2 can not use on k8s 1.16+
-3. In order to simplify the following tests, Kevin will confirm the deployment process of kubefed on K8S 1.13 env.
+3. In order to simplify the following tests, Kevin will confirm the deployment process of kubefed on K8S 1.13 env.(X86)
 
 
 
