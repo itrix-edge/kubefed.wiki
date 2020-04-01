@@ -10,6 +10,7 @@ weekly work report
 
 
 Related issue:
+ - https://github.com/kubernetes-sigs/kubefed/issues/1143
  - https://github.com/istio/istio/issues/17167
  - https://github.com/helm/helm/issues/6374
  - https://github.com/helm/helm/issues/6458
