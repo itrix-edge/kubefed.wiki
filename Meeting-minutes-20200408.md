@@ -6,7 +6,7 @@ weekly status report
 
 
 Related issue:
- - helm2 on arm64
+ - helm2 Crash on arm64
     - https://github.com/helm/helm/issues/4433
  - helm2 Error: no available release name found 
     - https://github.com/helm/helm/issues/3055
