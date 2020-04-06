@@ -1,6 +1,6 @@
 weekly status report
 
-1. Kubefed only support deployment with helm 2 at the moment, especially since helm 3 is not officially released yet (still in beta). 
+1. Kubefed only support deployment with helm2 at the moment, especially since helm3 is not officially released yet (still in beta). 
 2. Deploy kubefed(v0.1.0) on K8S(1.13) Linux(**X86**) by helm(v2.16.5) successfully, confirmed the deployment process.
 3. Deploy kubefed(v0.1.0) on K8S(1.13) Linux(**ARM64**) by helm(v2.16.5) successfully, use rebuilt code and images.
 4. Function testing now.
