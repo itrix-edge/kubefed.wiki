@@ -6,5 +6,5 @@ weekly status report
 
 
 Related issue:
-helm2 on arm64
-https://github.com/helm/helm/issues/4433
+ - helm2 on arm64
+    - https://github.com/helm/helm/issues/4433
