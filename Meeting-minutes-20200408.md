@@ -5,7 +5,7 @@ weekly status report
 3. Deploy kubefed(v0.1.0) on K8S(1.13) Linux(**ARM64**) by helm(v2.16.5) successfully, use rebuilt code and images.
 4. Function testing 
       - (done) Successfully registered the local k8s cluster to federetion.
-      - (going) Try to register the k8s cluster in the field to federation. 
+      - (going) Try to register k8s cluster from other field to federation. 
       - (next) Service test 
           - Create service to assign cluster.
           - Create service from federation and allocate different numbers of pods in different clusters.
