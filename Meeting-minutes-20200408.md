@@ -7,8 +7,8 @@ weekly status report
       - (done) Successfully registered the local k8s cluster to federetion.
       - (going) Try to register the k8s cluster in the field to federation. 
       - (next) Service test 
-          - Deploy service to assign cluster.
-          - Create directly from federal resources and allocate different numbers of pods in different clusters.
+          - Create service to assign cluster.
+          - Create service from federation and allocate different numbers of pods in different clusters.
 
 Related issue:
  - helm2 Crash on arm64
