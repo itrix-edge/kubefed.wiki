@@ -9,7 +9,7 @@ weekly status report
       -  Service test 
           - (going) Create service by kubefed to assign cluster.
           - (next) Create service by kubefed and allocate different numbers of pods in different clusters.
-
+          - 差異化佈署
 Related issue:
  - helm2 Crash on arm64
     - https://github.com/helm/helm/issues/4433
