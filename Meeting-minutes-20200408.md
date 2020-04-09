@@ -6,9 +6,9 @@ weekly status report
 4. Function testing 
       - (done) Successfully registered the local k8s cluster to federetion.
       - (going) Try to register k8s cluster from other field to federation. 
-      - (next) Service test 
-          - Create service by kubefed to assign cluster.
-          - Create service by kubefed and allocate different numbers of pods in different clusters.
+      -  Service test 
+          - (going) Create service by kubefed to assign cluster.
+          - (next) Create service by kubefed and allocate different numbers of pods in different clusters.
 
 Related issue:
  - helm2 Crash on arm64
