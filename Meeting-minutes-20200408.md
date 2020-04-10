@@ -9,7 +9,8 @@ weekly status report
       -  Service test 
           - (going) Create service by kubefed to assign cluster.
           - (next) Create service by kubefed and allocate different numbers of pods in different clusters.
-          - 差異化佈署
+          - (next) 應用服務版本差異化佈署
+      - ARM64和X86可以聯邦嗎?
 
 
 Related issue:
