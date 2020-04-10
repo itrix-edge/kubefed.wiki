@@ -18,3 +18,6 @@ Related issue:
     - https://github.com/helm/helm/issues/4433
  - helm2 Error: no available release name found 
     - https://github.com/helm/helm/issues/3055
+
+參考資料:
+https://juejin.im/post/5db6a43be51d452a01253454
