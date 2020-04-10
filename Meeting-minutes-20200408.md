@@ -20,4 +20,4 @@ Related issue:
     - https://github.com/helm/helm/issues/3055
 
 參考資料:
-https://juejin.im/post/5db6a43be51d452a01253454
+ - https://juejin.im/post/5db6a43be51d452a01253454
