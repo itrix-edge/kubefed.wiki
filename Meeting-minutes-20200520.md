@@ -5,4 +5,4 @@ weekly status report
 2. 這週在準備安裝K8S的前置作業(kernel更新、Ansible、docker、enable-mdns、NVME設定)。
 3. 預計這周開始做K8S的安裝，完成後再放進機房。
  
-![](file:///C:/Users/%E7%85%9C%E5%BC%9F%E5%BC%9F/Desktop/image001.jpg)
+
